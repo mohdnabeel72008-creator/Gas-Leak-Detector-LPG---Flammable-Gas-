@@ -31,6 +31,16 @@ The system uses an MQ-6 gas sensor to monitor gas levels and an Arduino UNO to p
 | LCD VCC | 5V |
 | LCD GND | GND |
 
+## Circuit Diagram
+
+The following diagram illustrates the hardware connections between the Arduino UNO, MQ-6 gas sensor, buzzer, and 16x2 I2C LCD display.
+
+<div align="center">
+
+<img src="circuit_MQ6_diagram.png" width="800" alt="LeakAlert Circuit Diagram">
+
+</div>
+
 ## Working Principle
 1. The MQ-6 sensor monitors LPG-related gas levels.
 2. Arduino reads the sensor's analog output.
