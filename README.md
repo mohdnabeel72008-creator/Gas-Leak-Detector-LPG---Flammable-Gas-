@@ -2,10 +2,9 @@
 
 # LeakAlert – Multi-Gas Leakage Monitor
 
-<img src="
-Gas Leak Detector Thumbnail_page-0001.jpg" width="800">
-
+<img src="Gas Leak Detector Thumbnail_page-0001.jpg" width="800">
 </div>
+
 # LeakAlert – LPG & Flammable Gas Alert System
 
 ## Overview
